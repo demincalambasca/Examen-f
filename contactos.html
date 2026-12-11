@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="servicio tecnico tecnofix en popayan" />
+    <title>tecnofix | contacto</title>
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="contenedor header-contenido">
+        <a class="marca" href="index.html">
+          <span class="marca-icono">tf</span>
+          <span>
+            <strong>tecnofix</strong>
+            <small>soluciones para tus equipos</small>
+          </span>
+        </a>
+        <p class="eslogan">tecnologia en buenas manos</p>
+      </div>
+    </header>
+    <nav class="navbar">
+      <div class="contenedor nav-contenido">
+        <a href="index.html">inicio</a>
+        <a href="servicios.html">servicios</a>
+        <a href="productos.html">productos</a>
+        <a href="nosotros.html">nosotros</a>
+        <a class="activo" aria-current="page" href="contacto.html">contacto</a>
+      </div>
+    </nav>
+    <main class="contenedor contenido pagina">
+      <section class="titulo-pagina">
+        <p class="etiqueta">estamos para ayudarte</p>
+        <h1>contactanos</h1>
+        <p>solicita una revision y cuentanos que problema presenta tu equipo.</p>
+      </section>
+      <section class="seccion contacto-layout">
+        <article class="tarjeta">
+          <h2>informacion del taller</h2>
+          <p>comunicate con nosotros para consultar disponibilidad.</p>
+          <address>
+            <p>
+              <strong>direccion</strong>
+              <br />
+              popayan, cauca, colombia
+            </p>
+            <p>
+              <strong>telefono</strong>
+              <br />
+              +57 300 000 0000
+            </p>
+            <p>
+              <strong>correo</strong>
+              <br />
+              contacto@tecnofix.com
+            </p>
+            <p>
+              <strong>horario</strong>
+              <br />
+              lunes a sabado, 8:00 a. m. a 6:00 p. m.
+            </p>
+          </address>
+          <p class="nota">datos de contacto de ejemplo: actualizalos con la informacion real.</p>
+        </article>
+        <section class="tarjeta">
+          <h2>solicitar un servicio</h2>
+          <form action="https://formsubmit.co/contacto@tecnofix.com" method="POST">
+            <div class="campo">
+              <label for="nombre">nombre completo</label>
+              <input
+                id="nombre"
+                name="nombre"
+                required
+                minlength="3"
+                placeholder="escribe tu nombre"
+              />
+            </div>
+            <div class="campo">
+              <label for="correo">correo electronico</label>
+              <input
+                type="email"
+                id="correo"
+                name="correo"
+                required
+                placeholder="nombre@correo.com"
+              />
+            </div>
+            <div class="campo">
+              <label for="celular">celular</label>
+              <input
+                type="tel"
+                id="celular"
+                name="celular"
+                required
+                pattern="[0-9]{10}"
+                placeholder="numero de 10 digitos"
+              />
+            </div>
+            <div class="campo">
+              <label for="servicio">servicio que necesitas</label>
+              <select id="servicio" name="servicio" required>
+                <option value="">selecciona una opcion</option>
+                <option>mantenimiento de computador</option>
+                <option>reparacion de portatil</option>
+                <option>revision de celular</option>
+                <option>diagnostico de equipo</option>
+                <option>consulta de accesorios</option>
+                <option>otro</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="descripcion">describe el problema o solicitud</label>
+              <textarea
+                id="descripcion"
+                name="descripcion"
+                rows="5"
+                required
+                minlength="10"
+                placeholder="cuentanos que sucede"
+              ></textarea>
+            </div>
+            <div class="acciones">
+              <button class="boton" type="submit">enviar solicitud</button>
+              <button class="boton boton-secundario" type="reset">limpiar</button>
+            </div>
+          </form>
+        </section>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="contenedor footer-contenido">
+        <div>
+          <strong>tecnofix</strong>
+          <p>tecnologia en buenas manos</p>
+        </div>
+        <p>popayan, cauca · servicio tecnico y accesorios</p>
+        <small>© 2026 tecnofix. todos los derechos reservados.</small>
+      </div>
+    </footer>
+  </body>
+</html>
