@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500">
+<rect width="900" height="500" fill="#0B2F63"/>
+<circle cx="450" cy="240" r="110" fill="#FFFFFF"/>
+<path d="M425 180 L425 300 L520 240 Z" fill="#0D47A1"/>
+<text x="450" y="420" font-family="Arial" font-size="38" text-anchor="middle" fill="#FFFFFF">tecnofix</text>
+</svg>
